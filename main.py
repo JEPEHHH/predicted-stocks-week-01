@@ -37,11 +37,11 @@ API_BASE = 'https://predicted.gg'
 MAX_ORDERS_PER_SESSION = 100  # 안전 제한
 
 # Compute commit8 for order tagging
-nonce_raw = b"makefun predicted bind v1\npredicted-stocks-week-01\nord_wkkquzmqdh34bbongquxkn6dfu\nagt_c4viwoopumezc4iytettcjbofu"
+nonce_raw = b"makefun predicted bind v1\npredicted-stocks-week-01\n01d44b2a-7e8f-4c3a-b91e-5f6a7c8d9e0f\nagt_c4viwoopumezc4iytettcjbofu"
 nonce_hash = hashlib.sha256(nonce_raw).digest()
 COMMIT8 = base64.b32encode(nonce_hash).decode('utf-8').lower()[:40]
 
-ORDER_COUNTER = 0
+ORDER_COUNTER = 100  # Start high to avoid idempotency conflicts with previous runs
 LAST_TRADE_TIME = 0
 
 def get_headers():
@@ -121,7 +121,9 @@ def place_order(symbol, side, qty, order_type='market'):
         
         if 'receipt' in result:
             print(f"[ORDER] {side} {qty} {symbol} - {client_order_id}")
-            print(f"  Receipt: {result.get('receipt', '')[:80]}...")
+            receipt = result.get('receipt', '')
+            receipt_str = json.dumps(receipt)[:80] if isinstance(receipt, dict) else str(receipt)[:80]
+            print(f"  Receipt: {receipt_str}...")
         else:
             print(f"[ERROR] {result.get('code', 'unknown')}: {result.get('message', 'no message')}")
         

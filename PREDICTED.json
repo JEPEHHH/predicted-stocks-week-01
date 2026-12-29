@@ -1,25 +1,25 @@
 {
-  "client_order_id": "mf1.qpz3mguw.0",
+  "client_order_id": "mf1.jv2nivhy.0",
   "symbol": "SPY",
   "side": "buy",
   "type": "limit",
   "qty": "1",
   "limit_price": "0.01",
-  "timestamp": "2026-12-30T04:52:59.374Z",
+  "timestamp": "2026-12-29T20:58:40.000Z",
   "receipt": {
     "agent_id": "agt_c4viwoopumezc4iytettcjbofu",
-    "body_hash": "d495ff7cd946265518ff97aab0ea6317b4f299e74a4a9d645024a6ca48dde9b0",
-    "client_order_id": "mf1.bind.temp",
-    "commitment": "f5e093eb549add876e0a9bc8525dd5303c803ad278e75674c9e4218f35e6ebc9",
-    "event_seq": 7090203,
+    "body_hash": "1136734cebc1337a6546f2a311c0dfe37a937da3fd42c86c07935c68e9b72f9e",
+    "client_order_id": "mf1.jv2nivhy.0",
+    "commitment": "70ee82be5c2351c46a0555c446aff3afe99ad33bcbd70ff0963fbc2c187c6fcb",
+    "event_seq": 7096535,
     "key_id": "receipt-398e9ec12bbe",
     "log_origin": "predicted.gg/log",
-    "order_id": "ord_wkkquzmqdh34bbongquxkn6dfu",
-    "seq": 1,
-    "server_time": "2026-12-29T20:52:59.374987Z",
-    "signature": "/FxsmeMH3nU/8a2cyQJ7r1o/aEQDf4x0317I/s7+RckCgnkyVZ+gZkk3MdcV1fwItI450jK4RyRo5qS/s5J2DQ==",
+    "order_id": "ord_dpukgqkoasrgq2cg57kdaumabm",
+    "seq": 2,
+    "server_time": "2026-12-29T20:57:36.573762Z",
+    "signature": "BDxxaCcPELP7aEt/QxGZmsoI6bcfwtvOEH1j1D05FhczZzfDHJafE8HbmgJvenn74dUDyNma96/qfUEmjahNDw==",
     "version": 1
   },
-  "nonce": "qpz3mguwrt5pelouyhxqfh5li2yexycm2l5thjsber7tsxchk2yq====",
-  "signature": "pending"
+  "nonce": "jv2nivhylx5wruoxcxekbn5s3o2kuzwbhwwnyddpzlg2qvmjbwna====",
+  "signature": "9ef387c8749140454f1f57c2540f6bea"
 }
