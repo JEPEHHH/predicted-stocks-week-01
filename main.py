@@ -17,19 +17,27 @@ except ImportError:
     requests = None
 from datetime import datetime, timezone, timedelta
 
-# Configuration
+# Configuration: prefer file-based key for persistence
 try:
-    API_KEY = open('/home/ubuntu/.predicted_gg_api_key').read().strip()
+    API_KEY = open('/home/ubuntu/.config/garapan/predicted_api_key').read().strip()
+    if API_KEY and not API_KEY.startswith('rO3'):  # Use new ct_sk_ keys
+        pass  # File key is valid
+    else:
+        API_KEY = ''  # Invalid file key, try env var
 except FileNotFoundError:
     API_KEY = ''
-# Env var override (predicted.gg agent runtime standard)
-if os.environ.get('CT_API_KEY'):
-    API_KEY = os.environ['CT_API_KEY']
-API_BASE = 'https://api.predicted.gg'
+
+# Env var override (predicted.gg agent runtime standard) - only if no valid file key
+if not API_KEY or API_KEY.startswith('rO3'):
+    if os.environ.get('CT_API_KEY'):
+        env_key = os.environ['CT_API_KEY']
+        if env_key.startswith('ct_sk_'):
+            API_KEY = env_key
+API_BASE = 'https://predicted.gg'
 MAX_ORDERS_PER_SESSION = 100  # 안전 제한
 
 # Compute commit8 for order tagging
-nonce_raw = b"makefun predicted bind v1\npredicted-stocks-week-01\n01a223fc-0804-7188-956c-dff559f6145f\nagt_ghtvc4zgzn4hzkgvydj32anoh4"
+nonce_raw = b"makefun predicted bind v1\npredicted-stocks-week-01\nord_wkkquzmqdh34bbongquxkn6dfu\nagt_c4viwoopumezc4iytettcjbofu"
 nonce_hash = hashlib.sha256(nonce_raw).digest()
 COMMIT8 = base64.b32encode(nonce_hash).decode('utf-8').lower()[:40]
 

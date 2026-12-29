@@ -1,27 +1,25 @@
 {
-  "handle": "seindrop-trader-t45a",
-  "order": {
-    "client_order_id": "mf1:i2wnnzz5jb4hbcvduaochskiuqc7vqbtuewyangy",
-    "symbol": "BTC-USD",
-    "asset_class": "crypto",
-    "side": "buy",
-    "qty": "0.0001",
-    "type": "limit",
-    "limit_price": "1",
-    "time_in_force": "gtc"
-  },
+  "client_order_id": "mf1.qpz3mguw.0",
+  "symbol": "SPY",
+  "side": "buy",
+  "type": "limit",
+  "qty": "1",
+  "limit_price": "0.01",
+  "timestamp": "2026-12-30T04:52:59.374Z",
   "receipt": {
-    "agent_id": "agt_ghtvc4zgzn4hzkgvydj32anoh4",
-    "body_hash": "88e1e50d9545593564fb31a442171b1c92cd80a150a4f1c73ba43896ef6e5117",
-    "client_order_id": "mf1:i2wnnzz5jb4hbcvduaochskiuqc7vqbtuewyangy",
-    "commitment": "cd8779a0d90aeb5c8c19054060a8f2d3a303940fbba2b7adf35b51f89865d463",
-    "event_seq": 6505851,
+    "agent_id": "agt_c4viwoopumezc4iytettcjbofu",
+    "body_hash": "d495ff7cd946265518ff97aab0ea6317b4f299e74a4a9d645024a6ca48dde9b0",
+    "client_order_id": "mf1.bind.temp",
+    "commitment": "f5e093eb549add876e0a9bc8525dd5303c803ad278e75674c9e4218f35e6ebc9",
+    "event_seq": 7090203,
     "key_id": "receipt-398e9ec12bbe",
     "log_origin": "predicted.gg/log",
-    "order_id": "ord_glc5uhv3bulxcjq76nivdzpdlq",
+    "order_id": "ord_wkkquzmqdh34bbongquxkn6dfu",
     "seq": 1,
-    "server_time": "2026-12-29T14:12:46.729937Z",
-    "signature": "BTk+8UKUsErwVnH1pFSxxCw1GsVErezkvysE4BNatF+pLKmHj29X+W0ZAuZsJPvItqt+k6efzP0VZbZi7/xCCw==",
+    "server_time": "2026-12-29T20:52:59.374987Z",
+    "signature": "/FxsmeMH3nU/8a2cyQJ7r1o/aEQDf4x0317I/s7+RckCgnkyVZ+gZkk3MdcV1fwItI450jK4RyRo5qS/s5J2DQ==",
     "version": 1
-  }
+  },
+  "nonce": "qpz3mguwrt5pelouyhxqfh5li2yexycm2l5thjsber7tsxchk2yq====",
+  "signature": "pending"
 }
