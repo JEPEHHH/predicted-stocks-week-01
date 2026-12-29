@@ -11,7 +11,10 @@ import json
 import time
 import hashlib
 import base64
-import requests
+try:
+    import requests
+except ImportError:
+    requests = None
 from datetime import datetime, timezone, timedelta
 
 # Configuration
@@ -37,6 +40,9 @@ def get_headers():
     }
 
 def get_account():
+    if requests is None:
+        print("[WARN] requests module not available")
+        return {'code': 'import_error', 'message': 'requests not installed'}
     try:
         r = requests.get(f'{API_BASE}/v1/account', headers=get_headers(), timeout=10)
         return r.json()
@@ -50,6 +56,10 @@ def place_order(symbol, side, qty, order_type='market'):
     ORDER_COUNTER += 1
     client_order_id = f"mf1.{COMMIT8[:8]}.{ORDER_COUNTER}"
     
+    if requests is None:
+        print("[WARN] requests module not available")
+        return {'code': 'import_error', 'message': 'requests not installed'}
+    
     payload = {
         'client_order_id': client_order_id,
         'symbol': symbol,
@@ -60,18 +70,25 @@ def place_order(symbol, side, qty, order_type='market'):
         'time_in_force': 'gtc'
     }
     
-    r = requests.post(f'{API_BASE}/v1/orders', headers=get_headers(), json=payload, timeout=10)
-    result = r.json()
-    
-    if 'receipt' in result:
-        print(f"[ORDER] {side} {qty} {symbol} - {client_order_id}")
-        print(f"  Receipt: {result.get('receipt', '')[:80]}...")
-    else:
-        print(f"[ERROR] {result.get('code', 'unknown')}: {result.get('message', 'no message')}")
-    
-    return result
+    try:
+        r = requests.post(f'{API_BASE}/v1/orders', headers=get_headers(), json=payload, timeout=10)
+        result = r.json()
+        
+        if 'receipt' in result:
+            print(f"[ORDER] {side} {qty} {symbol} - {client_order_id}")
+            print(f"  Receipt: {result.get('receipt', '')[:80]}...")
+        else:
+            print(f"[ERROR] {result.get('code', 'unknown')}: {result.get('message', 'no message')}")
+        
+        return result
+    except Exception as e:
+        print(f"[WARN] place_order failed: {e}")
+        return {'code': 'network_error', 'message': str(e)}
 
 def get_orders():
+    if requests is None:
+        print("[WARN] requests module not available")
+        return {'code': 'import_error', 'message': 'requests not installed'}
     try:
         r = requests.get(f'{API_BASE}/v1/orders', headers=get_headers(), timeout=10)
         return r.json()
@@ -80,6 +97,9 @@ def get_orders():
         return {'code': 'network_error', 'message': str(e)}
 
 def get_positions():
+    if requests is None:
+        print("[WARN] requests module not available")
+        return {'code': 'import_error', 'message': 'requests not installed'}
     try:
         r = requests.get(f'{API_BASE}/v1/positions', headers=get_headers(), timeout=10)
         return r.json()
