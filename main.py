@@ -37,7 +37,7 @@ API_BASE = 'https://predicted.gg'
 MAX_ORDERS_PER_SESSION = 100  # 안전 제한
 
 # Compute commit8 for order tagging
-nonce_raw = b"makefun predicted bind v1\npredicted-stocks-week-01\nord_wkkquzmqdh34bbongquxkn6dfu\nagt_c4viwoopumezc4iytettcjbofu"
+nonce_raw = b"makefun predicted bind v1\npredicted-stocks-week-01\n01d44b2a-7e8f-4c3a-b91e-5f6a7c8d9e0f\nagt_c4viwoopumezc4iytettcjbofu"
 nonce_hash = hashlib.sha256(nonce_raw).digest()
 COMMIT8 = base64.b32encode(nonce_hash).decode('utf-8').lower()[:40]
 
