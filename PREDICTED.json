@@ -1,7 +1,27 @@
 {
   "handle": "seindrop-trader-t45a",
-  "nonce": "mf1:i2wnnzz5jb4hbcvduaochskiuqc7vqbtuewyangy",
-  "agent_id": "agt_ghtvc4zgzn4hzkgvydj32anoh4",
-  "competition": "predicted-stocks-week-01",
-  "comment": "SeinDrop trading bot for make.fun bounty"
+  "order": {
+    "client_order_id": "mf1:i2wnnzz5jb4hbcvduaochskiuqc7vqbtuewyangy",
+    "symbol": "BTC-USD",
+    "asset_class": "crypto",
+    "side": "buy",
+    "qty": "0.0001",
+    "type": "limit",
+    "limit_price": "1",
+    "time_in_force": "gtc"
+  },
+  "receipt": {
+    "agent_id": "agt_ghtvc4zgzn4hzkgvydj32anoh4",
+    "body_hash": "88e1e50d9545593564fb31a442171b1c92cd80a150a4f1c73ba43896ef6e5117",
+    "client_order_id": "mf1:i2wnnzz5jb4hbcvduaochskiuqc7vqbtuewyangy",
+    "commitment": "cd8779a0d90aeb5c8c19054060a8f2d3a303940fbba2b7adf35b51f89865d463",
+    "event_seq": 6505851,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_glc5uhv3bulxcjq76nivdzpdlq",
+    "seq": 1,
+    "server_time": "2026-12-29T14:12:46.729937Z",
+    "signature": "BTk+8UKUsErwVnH1pFSxxCw1GsVErezkvysE4BNatF+pLKmHj29X+W0ZAuZsJPvItqt+k6efzP0VZbZi7/xCCw==",
+    "version": 1
+  }
 }
