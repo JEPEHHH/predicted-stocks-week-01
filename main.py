@@ -15,7 +15,10 @@ import requests
 from datetime import datetime, timezone, timedelta
 
 # Configuration
-API_KEY = open('/home/ubuntu/.predicted_gg_api_key').read().strip()
+try:
+    API_KEY = open('/home/ubuntu/.predicted_gg_api_key').read().strip()
+except FileNotFoundError:
+    API_KEY = ''
 API_BASE = 'https://api.predicted.gg'
 MAX_ORDERS_PER_SESSION = 100  # 안전 제한
 
