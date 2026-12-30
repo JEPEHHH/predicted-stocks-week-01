@@ -36,10 +36,14 @@ if not API_KEY or API_KEY.startswith('rO3'):
 API_BASE = 'https://predicted.gg'
 MAX_ORDERS_PER_SESSION = 100  # 안전 제한
 
-# Compute commit8 for order tagging
-nonce_raw = b"makefun predicted bind v1\npredicted-stocks-week-01\n01d44b2a-7e8f-4c3a-b91e-5f6a7c8d9e0f\nagt_c4viwoopumezc4iytettcjbofu"
-nonce_hash = hashlib.sha256(nonce_raw).digest()
-COMMIT8 = base64.b32encode(nonce_hash).decode('utf-8').lower()[:40]
+# Compute commit8 from actual git commit SHA (first 8 hex chars per competition rules)
+import subprocess
+try:
+    COMMIT8 = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=os.path.dirname(os.path.abspath(__file__))
+                                      if '__file__' in dir() else '/home/ubuntu/predicted-stocks-week-01'
+                                      ).decode('utf-8').strip()[:8]
+except Exception:
+    COMMIT8 = "034c7f8a"  # fallback to known commit
 
 ORDER_COUNTER = 100  # Start high to avoid idempotency conflicts with previous runs
 LAST_TRADE_TIME = 0
