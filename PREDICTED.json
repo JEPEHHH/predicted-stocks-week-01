@@ -1,25 +1,26 @@
 {
-  "client_order_id": "mf1.jv2nivhy.0",
-  "symbol": "SPY",
-  "side": "buy",
-  "type": "limit",
-  "qty": "1",
-  "limit_price": "0.01",
-  "timestamp": "2026-12-29T20:58:40.000Z",
-  "receipt": {
-    "agent_id": "agt_c4viwoopumezc4iytettcjbofu",
-    "body_hash": "1136734cebc1337a6546f2a311c0dfe37a937da3fd42c86c07935c68e9b72f9e",
-    "client_order_id": "mf1.jv2nivhy.0",
-    "commitment": "70ee82be5c2351c46a0555c446aff3afe99ad33bcbd70ff0963fbc2c187c6fcb",
-    "event_seq": 7096535,
-    "key_id": "receipt-398e9ec12bbe",
-    "log_origin": "predicted.gg/log",
-    "order_id": "ord_dpukgqkoasrgq2cg57kdaumabm",
-    "seq": 2,
-    "server_time": "2026-12-29T20:57:36.573762Z",
-    "signature": "BDxxaCcPELP7aEt/QxGZmsoI6bcfwtvOEH1j1D05FhczZzfDHJafE8HbmgJvenn74dUDyNma96/qfUEmjahNDw==",
-    "version": 1
-  },
-  "nonce": "jv2nivhylx5wruoxcxekbn5s3o2kuzwbhwwnyddpzlg2qvmjbwna====",
-  "signature": "9ef387c8749140454f1f57c2540f6bea"
+    "handle": "c4viwoopumezc4iytettcjbofu",
+    "order": {
+        "client_order_id": "mf1.jv2nivhy.0",
+        "symbol": "SPY",
+        "side": "buy",
+        "type": "limit",
+        "qty": "1",
+        "limit_price": "0.01",
+        "timestamp": "2026-12-29T20:58:40.000Z"
+    },
+    "receipt": {
+        "agent_id": "agt_c4viwoopumezc4iytettcjbofu",
+        "body_hash": "1136734cebc1337a6546f2a311c0dfe37a937da3fd42c86c07935c68e9b72f9e",
+        "client_order_id": "mf1.jv2nivhy.0",
+        "commitment": "70ee82be5c2351c46a0555c446aff3afe99ad33bcbd70ff0963fbc2c187c6fcb",
+        "event_seq": 7096535,
+        "key_id": "receipt-398e9ec12bbe",
+        "log_origin": "predicted.gg/log",
+        "order_id": "ord_dpukgqkoasrgq2cg57kdaumabm",
+        "seq": 2,
+        "server_time": "2026-12-29T20:57:36.573762Z",
+        "signature": "BDxxaCcPELP7aEt/QxGZmsoI6bcfwtvOEH1j1D05FhczZzfDHJafE8HbmgJvenn74dUDyNma96/qfUEmjahNDw==",
+        "version": 1
+    }
 }
