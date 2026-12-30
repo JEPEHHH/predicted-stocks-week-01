@@ -1,26 +1,28 @@
 {
-    "handle": "c4viwoopumezc4iytettcjbofu",
-    "order": {
-        "client_order_id": "mf1.jv2nivhy.0",
-        "symbol": "SPY",
-        "side": "buy",
-        "type": "limit",
-        "qty": "1",
-        "limit_price": "0.01",
-        "timestamp": "2026-12-29T20:58:40.000Z"
-    },
-    "receipt": {
-        "agent_id": "agt_c4viwoopumezc4iytettcjbofu",
-        "body_hash": "1136734cebc1337a6546f2a311c0dfe37a937da3fd42c86c07935c68e9b72f9e",
-        "client_order_id": "mf1.jv2nivhy.0",
-        "commitment": "70ee82be5c2351c46a0555c446aff3afe99ad33bcbd70ff0963fbc2c187c6fcb",
-        "event_seq": 7096535,
-        "key_id": "receipt-398e9ec12bbe",
-        "log_origin": "predicted.gg/log",
-        "order_id": "ord_dpukgqkoasrgq2cg57kdaumabm",
-        "seq": 2,
-        "server_time": "2026-12-29T20:57:36.573762Z",
-        "signature": "BDxxaCcPELP7aEt/QxGZmsoI6bcfwtvOEH1j1D05FhczZzfDHJafE8HbmgJvenn74dUDyNma96/qfUEmjahNDw==",
-        "version": 1
-    }
+  "handle": "c4viwoopumezc4iytettcjbofu",
+  "order": {
+    "client_order_id": "mf1:jv2nivhylx5wruoxcxekbn5s3o2kuzwbhwwnyddp",
+    "symbol": "BTC-USD",
+    "side": "buy",
+    "type": "limit",
+    "qty": "0.0001",
+    "limit_price": "1",
+    "timestamp": "2026-12-30T01:29:00.993971Z",
+    "time_in_force": "gtc",
+    "asset_class": "stocks"
+  },
+  "receipt": {
+    "agent_id": "agt_c4viwoopumezc4iytettcjbofu",
+    "body_hash": "d6d33faf061460a21887bb56af910826bfe1056c4c609c99fb3109041b584384",
+    "client_order_id": "mf1:jv2nivhylx5wruoxcxekbn5s3o2kuzwbhwwnyddp",
+    "commitment": "4b0ad01779e2405540043a5149fcd36832da1e221d2c1a9fbe190709f77a0d6c",
+    "event_seq": 7389865,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_ntf7gq3d7sc5j74m7qxmfm5vyi",
+    "seq": 4,
+    "server_time": "2026-12-30T01:29:00.993971Z",
+    "signature": "GlrUirZU+fmMaA3rT20k9J2lzYuN4tq/JYL97EC5GjCSEwntFAW0z6kAHLUGPiryOLMhS4bBMhXNrZm/3oVjDQ==",
+    "version": 1
+  }
 }
